@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>OmniLuxe | Curated Vintage Living</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500&family=Cormorant+Garamond:wght@400;500;600&family=Dancing+Script:wght@500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/styles.css" />
+  </head>
+  <body>
+    <header class="ol-header">
+      <div class="logo">OmniLuxe</div>
+      <nav class="primary-nav">
+        <a href="index.html" class="active">Home</a>
+        <a href="#categories">Categories</a>
+        <a href="products.html">Products</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="header-extras">
+        <div class="search-box">
+          <input
+            type="search"
+            id="searchInput"
+            placeholder="Search the collection"
+            aria-label="Search articles"
+          />
+          <button id="searchButton">Go</button>
+        </div>
+        <div class="social-icons">
+          <a href="https://instagram.com" aria-label="Instagram" target="_blank" rel="noreferrer">
+            <svg viewBox="0 0 24 24" role="img" aria-hidden="true">
+              <path
+                d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5Zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3H7Zm5 4.5A4.5 4.5 0 1 1 7.5 13 4.5 4.5 0 0 1 12 8.5Zm0 2A2.5 2.5 0 1 0 14.5 13 2.5 2.5 0 0 0 12 10.5Zm6.75-4.5a1 1 0 1 1-1 1 1 1 0 0 1 1-1Z"
+              />
+            </svg>
+          </a>
+          <a href="https://pinterest.com" aria-label="Pinterest" target="_blank" rel="noreferrer">
+            <svg viewBox="0 0 24 24" role="img" aria-hidden="true">
+              <path
+                d="M12 2a9.5 9.5 0 0 0-3.4 18.4l1-3.7s-.2-1 0-1.5c.2-.8 1.2-5 1.2-5a3.5 3.5 0 0 1-.3-1.5c0-1.4.8-2.4 1.9-2.4.9 0 1.3.7 1.3 1.5 0 .9-.6 2.3-1 3.5a1.8 1.8 0 0 0 1.9 2.2c2.3 0 3.9-2.4 3.9-5.8 0-2.4-1.6-4.1-4.5-4.1A5.1 5.1 0 0 0 6.5 12a5.2 5.2 0 0 0 1 3.1.4.4 0 0 1 .1.4l-.4 1.5a.3.3 0 0 1-.5.2c-1.5-.6-2.3-2.7-2.3-4.4 0-3.6 2.6-7.7 8-7.7 4.2 0 7.4 3 7.4 7.1 0 4.1-2.6 7.4-6.2 7.4a3.2 3.2 0 0 1-2.8-1.4l-.7 2.4A11 11 0 1 0 12 2Z"
+              />
+            </svg>
+          </a>
+          <a href="https://x.com" aria-label="X" target="_blank" rel="noreferrer">
+            <svg viewBox="0 0 24 24" role="img" aria-hidden="true">
+              <path
+                d="M19.5 3h-3l-3.4 4.5-3.5-4.5H3l6.5 8.3L3.4 21h3.1l3.9-5.1 4 5.1H21l-6.7-8.6L19.5 3Zm-3 15h-1.7L7.4 6h1.8Z"
+              />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <p class="eyebrow">Est. 2025 · Curated Voices</p>
+        <h1>OmniLuxe Almanac</h1>
+        <p>
+          A vintage-inspired chronicle of attire, dwellings, journeys, finance, well-being, and the culinary arts.
+          Every story is paired with tactile imagery and thoughtful product studies.
+        </p>
+        <a class="cta-button" href="products.html">Explore Curated Products</a>
+      </section>
+
+      <section id="categories" class="categories">
+        <h2>Literary Categories</h2>
+        <div class="category-tags" id="categoryFilters">
+          <button class="tag active" data-category="all">All</button>
+          <button class="tag" data-category="Clothing & Accessories">Clothing & Accessories</button>
+          <button class="tag" data-category="Health & Beauty">Health & Beauty</button>
+          <button class="tag" data-category="Home & Garden">Home & Garden</button>
+          <button class="tag" data-category="Travel & Stay">Travel & Stay</button>
+          <button class="tag" data-category="Finance & Insurance">Finance & Insurance</button>
+          <button class="tag" data-category="Food & Beverage">Food & Beverage</button>
+        </div>
+      </section>
+
+      <section class="post-stack">
+        <div class="post-grid" id="postGrid" aria-live="polite"></div>
+        <div class="pagination" id="pagination" aria-label="Pagination"></div>
+      </section>
+
+      <section class="featured-products">
+        <div class="section-header">
+          <p class="eyebrow">Product Gazette</p>
+          <h2>Editor’s Picks</h2>
+          <p>
+            Vocational writers test, patina, and chronicle each object for provenance.
+          </p>
+        </div>
+        <div class="product-grid" id="featuredProducts"></div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-about">
+        <h3>OmniLuxe</h3>
+        <p>
+          A literary-inspired collective archiving refined living through thoughtful essays, tactile imagery,
+          and historically-informed product testing.
+        </p>
+      </div>
+      <div class="footer-links">
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="products.html">Products</a>
+        <a href="privacy.html">Privacy Policy</a>
+      </div>
+      <div class="footer-social">
+        <span>Follow</span>
+        <div class="social-icons">
+          <a href="https://instagram.com" aria-label="Instagram" target="_blank" rel="noreferrer">IG</a>
+          <a href="https://pinterest.com" aria-label="Pinterest" target="_blank" rel="noreferrer">Pin</a>
+          <a href="https://x.com" aria-label="X" target="_blank" rel="noreferrer">X</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="assets/app.js"></script>
+  </body>
+</html>
+
+
+
+
