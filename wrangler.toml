@@ -1,0 +1,15 @@
+name = "omniluxe"
+compatibility_date = "2025-12-03"
+
+[assets]
+directory = "."
+exclude = [
+  "wrangler.toml",
+  ".git",
+  ".gitignore",
+  "package.json",
+  "package-lock.json",
+  "node_modules",
+  "README.md"
+]
+
